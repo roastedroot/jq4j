@@ -64,7 +64,7 @@
     <jackson.version>2.23.0</jackson.version>
 
     <!-- runtime versions -->
-    <endive.version>1.2.0</endive.version>
+    <endive.version>1.3.0</endive.version>
   </properties>
 
   <build>
