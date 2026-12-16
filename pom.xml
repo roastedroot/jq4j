@@ -61,7 +61,7 @@
 
     <!-- test time versions -->
     <junit.version>5.14.5</junit.version>
-    <jackson.version>2.23.0</jackson.version>
+    <jackson.version>2.23.1</jackson.version>
 
     <!-- runtime versions -->
     <endive.version>1.3.0</endive.version>
